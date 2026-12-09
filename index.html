@@ -1867,7 +1867,8 @@
     .e8-stack { display: inline-flex; flex-direction: column; align-items: center; line-height: 1; letter-spacing: 0; }
     .e8-bars { display: flex; gap: .26rem; }
     .e8-bars i { display: block; width: .2rem; height: 1rem; background: currentColor; }
-    .e8-stack b { font-family: var(--font-display); font-weight: 700; font-synthesis: none; font-size: 1.7rem; line-height: .95; margin-top: .2rem; letter-spacing: 0; }
+    .e8-footer-font { font-family: 'Hammersmith One', 'Be Vietnam Pro', system-ui, sans-serif; font-weight: 400; font-synthesis: none; }
+    .e8-stack b { font-family: 'Hammersmith One', 'Be Vietnam Pro', system-ui, sans-serif; font-weight: 700; font-synthesis: none; font-size: 1.7rem; line-height: .95; margin-top: .2rem; letter-spacing: 0; }
   </style>
 </head>
 <body data-lang="vi" class="e8-grid-bg min-h-screen flex flex-col selection:bg-e8-orange/25 selection:text-e8-green">
@@ -2312,14 +2313,14 @@
   </main>
 
   <!-- FOOTER (ELEVENTH8 PUBLICATION STYLE WITH FULL SLOGAN UNDER LOGO) -->
-  <footer class="bg-e8-footer text-e8-bg mt-16" style="padding-bottom: env(safe-area-inset-bottom, 0px);">
+  <footer class="e8-footer-font bg-e8-footer text-e8-bg mt-16" style="padding-bottom: env(safe-area-inset-bottom, 0px);">
     <div class="max-w-7xl mx-auto px-4 sm:px-8 py-7 flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-6">
-      <div class="flex items-center justify-center flex-wrap gap-x-4 gap-y-2 text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] sm:tracking-[0.24em]">
+      <div class="flex items-center justify-center flex-wrap gap-x-4 gap-y-2 text-[10px] sm:text-xs uppercase tracking-[0.2em] sm:tracking-[0.24em]">
         <span>Ex insania sanitas</span>
         <span class="e8-stack" aria-label="eleventh8"><span class="e8-bars"><i></i><i></i></span><b>8</b></span>
         <span>Ex furore luciditas</span>
       </div>
-      <div class="text-[11px] sm:text-xs font-medium tracking-[0.08em] text-e8-bg/80">&copy; 2026 eleventh8&trade;</div>
+      <div class="text-[11px] sm:text-xs tracking-[0.08em] text-e8-bg/80">&copy; 2026 eleventh8&trade;</div>
     </div>
   </footer>
 

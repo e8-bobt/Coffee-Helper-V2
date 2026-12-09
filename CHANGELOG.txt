@@ -1,3 +1,7 @@
+2.1.1
+- Chân trang dùng đúng font Hammersmith One ở mọi ngôn ngữ (trước đó bị rơi về Be Vietnam Pro).
+  Màu nền #22320C và #F8F9F0 giữ nguyên, đúng theo ảnh mẫu.
+
 2.1.0
 - Bỏ giao diện tiếng Đức (nút DE và toàn bộ dữ liệu tiếng Đức). Còn lại: VI, EN, JA.
 - Favicon và icon ứng dụng mới theo ảnh eleventh8 (vòng cà phê + ký hiệu 11/8): favicon 32/48, icon 192/512,
