@@ -1,6 +1,6 @@
 // eleventh8 Brew — Service Worker (PWA 2.0)
 // Khi sửa nội dung, đổi số phiên bản VERSION để máy người dùng tải bản mới.
-const VERSION = 'v2.1.1';
+const VERSION = 'v2.2.0';
 const SHELL_CACHE = 'e8-brew-shell-' + VERSION;
 const FONT_CACHE = 'e8-brew-fonts';
 

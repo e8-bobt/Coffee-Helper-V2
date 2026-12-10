@@ -1,3 +1,9 @@
+2.2.0 — Kohi Mecha
+- Đổi tên chính thức của app thành "Kohi Mecha" (tiêu đề tab, tên cài đặt trên màn hình chính, tiêu đề đầu trang ở VI / EN / JA).
+- Logo đầu trang và favicon / icon ứng dụng đổi sang ảnh Kohi Mecha mới
+  (favicon 32/48, icon 192/512, maskable 512, apple-touch-icon 180).
+- Giữ nguyên toàn bộ tính năng và thiết kế còn lại. Dữ liệu đã lưu trên máy (thẻ MỚI đã xem, v.v.) không bị mất.
+
 2.1.1
 - Chân trang dùng đúng font Hammersmith One ở mọi ngôn ngữ (trước đó bị rơi về Be Vietnam Pro).
   Màu nền #22320C và #F8F9F0 giữ nguyên, đúng theo ảnh mẫu.

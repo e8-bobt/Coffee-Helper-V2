@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>eleventh8 — Sổ Tay Pha Cà Phê Thủ Công</title>
+  <title>Kohi Mecha</title>
 
   <!-- PWA Metadata & Theme Configuration -->
   <meta name="theme-color" content="#3D5919" />
-  <meta name="description" content="Cẩm nang pha chế cà phê thủ công eleventh8 — Bảng tính định lượng tự động và đồng hồ chiết xuất từng bước." />
+  <meta name="description" content="Kohi Mecha — cẩm nang pha chế cà phê thủ công: bảng tính định lượng tự động và đồng hồ chiết xuất từng bước." />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="eleventh8 Brew" />
+  <meta name="apple-mobile-web-app-title" content="Kohi Mecha" />
   <link rel="manifest" href="./manifest.json" />
   <meta name="mobile-web-app-capable" content="yes" />
   <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
@@ -441,6 +441,9 @@
   .h-9 {
     height: calc(var(--spacing) * 9);
   }
+  .h-10 {
+    height: calc(var(--spacing) * 10);
+  }
   .h-11 {
     height: calc(var(--spacing) * 11);
   }
@@ -494,6 +497,9 @@
   }
   .w-9 {
     width: calc(var(--spacing) * 9);
+  }
+  .w-10 {
+    width: calc(var(--spacing) * 10);
   }
   .w-11 {
     width: calc(var(--spacing) * 11);
@@ -1107,9 +1113,6 @@
   .text-white {
     color: var(--color-white);
   }
-  .lowercase {
-    text-transform: lowercase;
-  }
   .uppercase {
     text-transform: uppercase;
   }
@@ -1164,6 +1167,11 @@
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
     transition-duration: var(--tw-duration, var(--default-transition-duration));
   }
+  .transition-opacity {
+    transition-property: opacity;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
   .duration-200 {
     --tw-duration: 200ms;
     transition-duration: 200ms;
@@ -1188,6 +1196,9 @@
     }
     .group-hover\:text-white:is(:where(.group):hover *) {
       color: var(--color-white);
+    }
+    .group-hover\:opacity-90:is(:where(.group):hover *) {
+      opacity: 90%;
     }
   }
   .selection\:bg-e8-orange\/25 ::selection {
@@ -1276,8 +1287,14 @@
     .sm\:inline {
       display: inline;
     }
+    .sm\:h-12 {
+      height: calc(var(--spacing) * 12);
+    }
     .sm\:h-20 {
       height: calc(var(--spacing) * 20);
+    }
+    .sm\:w-12 {
+      width: calc(var(--spacing) * 12);
     }
     .sm\:flex-initial {
       flex: 0 auto;
@@ -1881,17 +1898,14 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
       <!-- Brand / Eleventh8 Digital Lowercase Logo + Journal Title -->
       <button onclick="resetToHome()" class="flex items-center gap-2.5 sm:gap-4 text-left group focus:outline-none shrink-0">
-        <!-- Lowercase digital logo: eleventh 8 (28:76 proportion) -->
-        <div class="e8-logo-mark e8-brand-font text-e8-green group-hover:text-e8-orange transition-colors select-none">
-          <span class="text-sm sm:text-base tracking-tight lowercase">eleventh</span>
-          <span class="text-2xl sm:text-3xl font-bold ml-0.5 leading-none">8</span>
-        </div>
+        <!-- Logo Kohi Mecha -->
+        <img src="./icons/icon-192.png" srcset="./icons/icon-192.png 1x, ./icons/icon-512.png 3x" alt="Kohi Mecha" width="48" height="48" class="w-10 h-10 sm:w-12 sm:h-12 block select-none group-hover:opacity-90 transition-opacity" draggable="false" />
 
         <div class="h-8 w-[1.5px] bg-e8-green/30 hidden md:block"></div>
 
         <div class="hidden sm:block">
           <span id="uiHeaderTitle" class="block font-display text-base lg:text-xl tracking-tight text-e8-green leading-none uppercase">
-            Sổ Tay Pha Chế Thủ Công
+            Kohi Mecha
           </span>
           <span id="uiHeaderSubtitle" class="block text-[10px] uppercase tracking-[0.18em] text-e8-muted font-semibold mt-1">
             CẨM NANG PHA CHẾ CÀ PHÊ
@@ -2466,7 +2480,7 @@
 
     const UI_I18N = {
       vi: {
-        headerTitle: 'Sổ Tay Pha Chế Thủ Công',
+        headerTitle: 'Kohi Mecha',
         headerSubtitle: 'CẨM NANG PHA CHẾ CÀ PHÊ',
         searchPlaceholder: 'Tìm Moka 4 cup, Irish coffee, kem béo...',
         compassBtnDesktop: 'La bàn hương vị',
@@ -2596,7 +2610,7 @@
         ]
       },
       en: {
-        headerTitle: 'Craft Brew Journal',
+        headerTitle: 'Kohi Mecha',
         headerSubtitle: 'CRAFT COFFEE BREWING GUIDE',
         searchPlaceholder: 'Search Moka 4 cup, Irish coffee, V60...',
         compassBtnDesktop: 'Flavor Compass',
@@ -2726,7 +2740,7 @@
         ]
       },
       ja: {
-        headerTitle: 'ハンドドリップ抽出手帖',
+        headerTitle: 'Kohi Mecha',
         headerSubtitle: 'ハンドドリップ・抽出ガイド',
         searchPlaceholder: 'マキネッタ 4カップ、アイリッシュコーヒー...',
         compassBtnDesktop: 'フレーバーコンパス',
