@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Kohi Mecha",
-  "short_name": "Kohi Mecha",
-  "description": "Kohi Mecha — cẩm nang pha chế cà phê thủ công: bảng tính định lượng tự động và đồng hồ chiết xuất từng bước. Chạy offline.",
+  "name": "kohimecha",
+  "short_name": "kohimecha",
+  "description": "kohimecha — cẩm nang pha chế cà phê thủ công: bảng tính định lượng tự động và đồng hồ chiết xuất từng bước. Chạy offline.",
   "lang": "vi",
   "start_url": "./",
   "scope": "./",

@@ -1,6 +1,11 @@
-2.2.0 — Kohi Mecha
-- Đổi tên chính thức của app thành "Kohi Mecha" (tiêu đề tab, tên cài đặt trên màn hình chính, tiêu đề đầu trang ở VI / EN / JA).
-- Logo đầu trang và favicon / icon ứng dụng đổi sang ảnh Kohi Mecha mới
+2.2.1
+- Đổi tên app thành "kohimecha" (viết liền, chữ thường) ở tiêu đề tab, tên cài đặt trên màn hình chính, đầu trang ở VI / EN / JA.
+- Favicon và icon ứng dụng đổi sang ảnh mới (ba vòng tròn + ký hiệu 11/8): favicon 32/48, icon 192/512, maskable 512, apple-touch-icon 180.
+- Logo đầu trang dùng cùng ảnh icon mới.
+
+2.2.0 — kohimecha
+- Đổi tên chính thức của app thành "kohimecha" (tiêu đề tab, tên cài đặt trên màn hình chính, tiêu đề đầu trang ở VI / EN / JA).
+- Logo đầu trang và favicon / icon ứng dụng đổi sang ảnh kohimecha mới
   (favicon 32/48, icon 192/512, maskable 512, apple-touch-icon 180).
 - Giữ nguyên toàn bộ tính năng và thiết kế còn lại. Dữ liệu đã lưu trên máy (thẻ MỚI đã xem, v.v.) không bị mất.
 
